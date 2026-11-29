@@ -1,5 +1,5 @@
 {
-"updated": 1795866801,
+"updated": 1795948204,
 "events": [
 {
 "date": "2026-10-25",
@@ -60,6 +60,12 @@
 "type": "first_snow",
 "text": "Prvá snehová pokrývka sezóny: 1 cm",
 "text_cs": "První sněhová pokrývka sezóny: 1 cm"
+},
+{
+"date": "2026-11-28",
+"type": "year_lo",
+"text": "Najchladnejšia noc roka 2026 zatiaľ: -6,2 °C",
+"text_cs": "Nejchladnější noc roku 2026 zatím: -6,2 °C"
 }
 ]
 }
