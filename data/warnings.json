@@ -1,17 +1,5 @@
 {
- "updated": 1795792045,
+ "updated": 1796127734,
  "area": "ORP Hradec Králové",
- "warnings": [
-  {
-   "event": "Stav sucha",
-   "level": "yellow",
-   "onset": "2026-11-24T13:00:00+01:00",
-   "expires": "",
-   "certainty": "Observed",
-   "description": "V reprezentativním hydrologickém profilu pro dané ORP poklesla hladina vodního toku na úroveň indikující sucho nebo zde poklesla i hladina podzemní vody v mělkých zvodních na úroveň indikující sucho.",
-   "instruction": "Užívání nebo nakládání s povrchovými nebo podzemními vodami musí být v souladu s Vodním zákonem, případně krajským plánem pro zvládání sucha a stavu nedostatku vody.",
-   "situation": "",
-   "web": "https://hamr.chmi.cz/"
-  }
- ]
+ "warnings": []
 }
