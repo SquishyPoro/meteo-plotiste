@@ -1,5 +1,5 @@
 {
-"updated": 1796228095,
+"updated": 1796321866,
 "events": [
 {
 "date": "2026-10-25",
@@ -72,6 +72,12 @@
 "type": "year_lo",
 "text": "Najchladnejšia noc roka 2026 zatiaľ: -9,7 °C",
 "text_cs": "Nejchladnější noc roku 2026 zatím: -9,7 °C"
+},
+{
+"date": "2026-12-02",
+"type": "year_lo",
+"text": "Najchladnejšia noc roka 2026 zatiaľ: -9,3 °C",
+"text_cs": "Nejchladnější noc roku 2026 zatím: -9,3 °C"
 }
 ]
 }
