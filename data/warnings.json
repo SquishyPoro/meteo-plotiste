@@ -1,5 +1,17 @@
 {
- "updated": 1796127734,
+ "updated": 1796404718,
  "area": "ORP Hradec Králové",
- "warnings": []
+ "warnings": [
+  {
+   "event": "Kluzké povrchy",
+   "level": "yellow",
+   "onset": "2026-12-04T10:26:27+01:00",
+   "expires": "2026-12-07T10:00:00+01:00",
+   "certainty": "Likely",
+   "description": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+   "instruction": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
+   "situation": "Počasí u nás bude ovlivňovat oblast vysokého tlaku vzduchu nad střední a západní Evropou.",
+   "web": "https://vystrahy-cr.chmi.cz/"
+  }
+ ]
 }
