@@ -1,11 +1,11 @@
 {
- "updated": 1796404718,
+ "updated": 1796488317,
  "area": "ORP Hradec Králové",
  "warnings": [
   {
    "event": "Kluzké povrchy",
    "level": "yellow",
-   "onset": "2026-12-04T10:26:27+01:00",
+   "onset": "2026-12-05T10:29:57+01:00",
    "expires": "2026-12-07T10:00:00+01:00",
    "certainty": "Likely",
    "description": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
