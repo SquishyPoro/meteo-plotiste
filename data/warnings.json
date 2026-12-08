@@ -1,27 +1,27 @@
 {
- "updated": 1796644676,
+ "updated": 1796733207,
  "area": "ORP Hradec Králové",
  "warnings": [
   {
    "event": "Kluzké povrchy",
    "level": "yellow",
-   "onset": "2026-12-07T10:02:28+01:00",
-   "expires": "2026-12-09T00:00:00+01:00",
+   "onset": "2026-12-08T11:31:13+01:00",
+   "expires": "2026-12-09T09:00:00+01:00",
    "certainty": "Likely",
-   "description": "Kluzké komunikace v důsledku namrznutí.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+   "description": "Kluzké komunikace v důsledku tvorby ledovky, v noci na středu a ještě dopoledne ve středu kvůli tvorbě náledí a zmrazků.\n\nPravděpodobné komplikace zejména v silniční dopravě. Hůře sjízdné a schůdné kluzké trasy a komunikace. Nebezpečí úrazu v důsledku uklouznutí. Omezení v řízení vozidla v důsledku namrznutí komunikace. Riziko smyku zejména při náhlém brždění, v zatáčkách a při prudším zrychlování. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
    "instruction": "Při pohybu venku chodit velmi opatrně, dlažba a nadchody namrzají nejdříve. Starší nebo méně mobilní lidé by měli omezit vycházení ven. Jezdit velmi opatrně, přizpůsobit jízdu stavu komunikace, mosty a estakády namrzají nejdříve. Počítat s prodloužením doby jízdy. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky.",
-   "situation": "Počasí u nás bude ovlivňovat oblast vysokého tlaku vzduchu nad střední a západní Evropou. V úterý přejde od severu přes naše území studená fronta.",
+   "situation": "V úterý přejde od severu přes naše území studená fronta. Ve středu ovlivní počasí u nás od západu okludující frontální systém.",
    "web": "https://vystrahy-cr.chmi.cz/"
   },
   {
-   "event": "Výhled jevů",
+   "event": "Rizikové sněhové jevy",
    "level": "yellow",
-   "onset": "2026-12-09T00:00:00+01:00",
-   "expires": "2026-12-10T00:00:00+01:00",
-   "certainty": "Unknown",
-   "description": "Předběžné varování.\n\nVe středu 9. 12. hlavně v Čechách tvorba souvislé sněhové pokrývky a možné komplikace v dopravě.",
-   "instruction": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
-   "situation": "Počasí u nás bude ovlivňovat oblast vysokého tlaku vzduchu nad střední a západní Evropou. V úterý přejde od severu přes naše území studená fronta.",
+   "onset": "2026-12-09T09:00:00+01:00",
+   "expires": "2026-12-09T22:00:00+01:00",
+   "certainty": "Likely",
+   "description": "Sněžení s tvorbou sněhové pokrývky o výšce 5 až 15 cm. \n\nPravděpodobné komplikace v silniční dopravě. Hůře sjízdné a schůdné trasy a komunikace, zhoršená viditelnost, omezení v řízení vozidla. Předpoklad omezení provozu na některých komunikacích, zpoždění spojů a pravděpodobný výskyt dopravních nehod.",
+   "instruction": "Jezdit a chodit velmi opatrně, přizpůsobit jízdu stavu komunikace. Sledovat dopravní zpravodajství. Nutnou výbavou jsou zimní pneumatiky se zákonem stanovenou minimální hloubkou dezénu pro zimní podmínky, na horách i sněhové řetězy. Na horách dodržovat pokyny Horské služby.",
+   "situation": "V úterý přejde od severu přes naše území studená fronta. Ve středu ovlivní počasí u nás od západu okludující frontální systém.",
    "web": "https://vystrahy-cr.chmi.cz/"
   }
  ]
