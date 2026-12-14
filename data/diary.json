@@ -1,5 +1,5 @@
 {
-"updated": 1797105096,
+"updated": 1797210495,
 "events": [
 {
 "date": "2026-10-25",
@@ -96,6 +96,12 @@
 "type": "first_snow",
 "text": "Prvá snehová pokrývka sezóny: 2 cm",
 "text_cs": "První sněhová pokrývka sezóny: 2 cm"
+},
+{
+"date": "2026-12-11",
+"type": "year_hi",
+"text": "Najteplejší deň roka 2026 zatiaľ: 6,5 °C",
+"text_cs": "Nejteplejší den roku 2026 zatím: 6,5 °C"
 }
 ]
 }
