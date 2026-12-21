@@ -1,5 +1,5 @@
 {
-"updated": 1797773296,
+"updated": 1797879801,
 "events": [
 {
 "date": "2026-10-25",
@@ -108,6 +108,12 @@
 "type": "year_hi",
 "text": "Najteplejší deň roka 2026 zatiaľ: 8,0 °C",
 "text_cs": "Nejteplejší den roku 2026 zatím: 8,0 °C"
+},
+{
+"date": "2026-12-19",
+"type": "year_hi",
+"text": "Najteplejší deň roka 2026 zatiaľ: 9,1 °C",
+"text_cs": "Nejteplejší den roku 2026 zatím: 9,1 °C"
 }
 ]
 }
