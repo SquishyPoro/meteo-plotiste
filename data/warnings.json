@@ -1,5 +1,17 @@
 {
- "updated": 1797024637,
+ "updated": 1798650825,
  "area": "ORP Hradec Králové",
- "warnings": []
+ "warnings": [
+  {
+   "event": "Výhled jevů",
+   "level": "yellow",
+   "onset": "2027-01-01T21:00:00+01:00",
+   "expires": "2027-01-02T12:00:00+01:00",
+   "certainty": "Unknown",
+   "description": "Nárazy větru jižních směrů se mohou místy pohybovat kolem 70 km/h, v horských a exponovaných polohách i kolem 90 km/h. Na horách se mohou místy tvořit sněhové jazyky a závěje. Předběžné varování.\n\nMožné komplikace v dopravě, energetice a dalších odvětvích, škody na majetku, omezení venkovních aktivit nebo i ohrožení zdraví člověka.",
+   "instruction": "Sledovat výstrahy v mobilní aplikaci ČHMÚ nebo na webových stránkách www.chmi.cz.",
+   "situation": "",
+   "web": "https://vystrahy-cr.chmi.cz/"
+  }
+ ]
 }
