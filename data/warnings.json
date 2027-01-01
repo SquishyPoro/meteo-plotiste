@@ -1,16 +1,16 @@
 {
- "updated": 1798713161,
+ "updated": 1798807551,
  "area": "ORP Hradec Králové",
  "warnings": [
   {
    "event": "Silný vítr",
    "level": "yellow",
-   "onset": "2027-01-01T20:00:00+01:00",
+   "onset": "2027-01-01T19:00:00+01:00",
    "expires": "2027-01-02T13:00:00+01:00",
    "certainty": "Likely",
    "description": "Silný jižní, později západní vítr s nárazy kolem 20 m/s (70 km/h).\n\nMožné komplikace v energetice, lesním hospodářství a dopravě. Možná poškození stromů a lesních porostů. Možné menší škody na energetické infrastruktuře, majetku a zejména starších budovách. Riziko úrazu uvolněnými předměty a zlomenými větvemi. Možné komplikace v dopravě.",
    "instruction": "Zajistit okna, dveře, odstranit nebo zabezpečit volně uložené předměty, stany, skleníky apod. Dbát zvýšené opatrnosti při pohybu venku a při řízení vozidel. Na horách omezit túry a nevydávat se zejména do hřebenových partií.",
-   "situation": "Počasí u nás výrazně ovlivní tlaková níže popstupující přes Německo k severovýchodu a s ní spojený frontální systém.",
+   "situation": "Počasí u nás výrazně ovlivní hluboká tlaková níže Eric popstupující přes Německo k severovýchodu a s ní spojený frontální systém.",
    "web": "https://vystrahy-cr.chmi.cz/"
   }
  ]
